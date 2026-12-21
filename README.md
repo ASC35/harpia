@@ -1,4 +1,6 @@
-<h1 align="center">HARPIA</h1>
+<p align="center">
+  <img src="assets/Logo.png" alt="HARPIA" width="380">
+</p>
 <p align="center">
   <strong>Plataforma Inteligente de Monitoramento e Análise Técnica Aeronáutica</strong><br>
   <a href="https://github.com/ASC35">Andressa da Silva Covo</a> · Análise e Desenvolvimento de Sistemas · Fatec Campinas<br>
