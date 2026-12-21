@@ -43,11 +43,13 @@ Se o servidor gravar um alerta e a confirmação se perder, o sistema de bordo d
 
 Esse será o primeiro teste de integração de ponta a ponta. O histórico deverá mostrar **duas tentativas de envio e um único alerta**.
 
-## Como vou avaliar a IA
+## Avaliação experimental
 
-Vou repetir os mesmos voos simulados três vezes. Na primeira rodada, os agentes terão acesso ao voo atual e à base técnica do A320-214. Na segunda, acrescentarei o histórico de voos. Na terceira, incluirei os registros de operação e manutenção disponíveis até o instante de cada análise.
+O estudo investigará a influência do histórico técnico de uma aeronave na capacidade da inteligência artificial de identificar anomalias e reconhecer padrões de recorrência.
 
-O objetivo é medir se o histórico permite detectar anomalias mais cedo e como ele afeta a precisão das detecções e o número de falsos alertas por voo.
+A avaliação utilizará cenários simulados e condições controladas de acesso ao histórico de voos e aos registros operacionais e de manutenção.
+
+Entre os indicadores avaliados estarão a precisão das detecções, a sensibilidade, o tempo de identificação das anomalias e a ocorrência de falsos alertas.
 
 *Conclusão prevista para maio de 2027. O estudo usa uma aeronave fictícia e dados simulados em ambiente de pesquisa.*
 
@@ -95,10 +97,12 @@ If the server saves an alert but the acknowledgment is lost, the onboard system 
 
 This will be the first end-to-end integration test. The expected outcome is **two recorded attempts and one alert** in the aircraft’s history.
 
-### How I will evaluate the AI agents
+### Experimental evaluation
 
-I will replay the same simulated flights three times. The first run uses current flight data and A320-214 technical references. The second adds previous flights. The third also includes operational and maintenance records available at the time of each analysis.
+The study will investigate how an aircraft's technical history influences the ability of artificial intelligence to detect anomalies and recognize recurring patterns.
 
-I will measure whether that history helps the agents detect anomalies earlier and how it affects detection precision and false alerts per flight.
+The evaluation will use simulated scenarios with controlled access to flight history, operational records and maintenance documentation.
+
+Performance metrics will include detection precision, recall, detection latency and false alert rates.
 
 *Expected completion in May 2027. The study uses a fictional aircraft and simulated data in a research environment.*
