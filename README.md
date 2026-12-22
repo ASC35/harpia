@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/Logo.png" alt="HARPIA" width="380">
+  <img src="assets/Logo.png?v=2" alt="HARPIA" width="380">
 </p>
 <p align="center">
   <strong>Plataforma Inteligente de Monitoramento e Análise Técnica Aeronáutica</strong><br>
